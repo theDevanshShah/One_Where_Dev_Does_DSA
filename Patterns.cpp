@@ -280,7 +280,7 @@ void pattern_14(int n)
 {
     cout << "Pattern 14" << endl;
 
-    int space = 2*(n-1);
+    int space = 2 * (n - 1);
     for (int i = 1; i <= n; i++)
     {
         // Numbers
@@ -290,7 +290,7 @@ void pattern_14(int n)
         }
 
         // Spaces
-        for (int j = 1; j <= space ; j++)
+        for (int j = 1; j <= space; j++)
         {
             cout << "_";
         }
@@ -304,6 +304,24 @@ void pattern_14(int n)
         space -= 2;
     }
 }
+
+void pattern_15(int n)
+{
+    cout << "Pattern 15" << endl;
+    int num = 1;
+    for (int i = 1; i <= n; i++)
+    {
+        for (int j = 1; j <= i; j++)
+        {
+            cout << num << " ";
+            num = num + 1;
+        }
+        cout << endl;
+    }
+}
+
+
+
 
 // Bonus Patterns From Code 360 By Coding Ninjas
 // Source -> https://www.naukri.com/code360/problems/inverted-left-half-pyramid_20323507?interviewProblemRedirection=true&search=half%20
@@ -346,7 +364,7 @@ int main()
     // pattern_12(5);
     // pattern_13(5);
     // pattern_14(4);
-
+    pattern_15(5);
 
     // Bonus Patterns
     // bonusPattern_1();

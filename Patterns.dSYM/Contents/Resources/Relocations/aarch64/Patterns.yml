@@ -2,24 +2,24 @@
 triple:          'arm64-apple-darwin'
 binary-path:     '/Users/devanshshah/Developer/One_Where_Dev_Does_DSA/Patterns'
 relocations:
-  - { offset: 0x4593, size: 0x8, addend: 0x0, symName: __ZStL8__ioinit, symObjAddr: 0x344D4, symBinAddr: 0x100008000, symSize: 0x0 }
-  - { offset: 0x46B4, size: 0x8, addend: 0x0, symName: __GLOBAL__sub_I_Patterns.cpp, symObjAddr: 0x10BC, symBinAddr: 0x100003A40, symSize: 0x14 }
-  - { offset: 0x46CB, size: 0x8, addend: 0x0, symName: __Z41__static_initialization_and_destruction_0v, symObjAddr: 0x1080, symBinAddr: 0x100003A04, symSize: 0x3C }
-  - { offset: 0x46EA, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0xF40, symBinAddr: 0x1000039E4, symSize: 0x20 }
-  - { offset: 0x4709, size: 0x8, addend: 0x0, symName: __Z14bonusPattern_1v, symObjAddr: 0xE58, symBinAddr: 0x1000038FC, symSize: 0xE8 }
-  - { offset: 0x478F, size: 0x8, addend: 0x0, symName: __Z10pattern_14i, symObjAddr: 0xD1C, symBinAddr: 0x1000037C0, symSize: 0x13C }
-  - { offset: 0x4857, size: 0x8, addend: 0x0, symName: __Z10patternn_3v, symObjAddr: 0xC74, symBinAddr: 0x100003718, symSize: 0xA8 }
-  - { offset: 0x48BA, size: 0x8, addend: 0x0, symName: __Z10pattern_13i, symObjAddr: 0xB44, symBinAddr: 0x1000035E8, symSize: 0x130 }
-  - { offset: 0x4970, size: 0x8, addend: 0x0, symName: __Z10pattern_12i, symObjAddr: 0xA64, symBinAddr: 0x100003508, symSize: 0xE0 }
-  - { offset: 0x4A01, size: 0x8, addend: 0x0, symName: __Z10pattern_11i, symObjAddr: 0x9B8, symBinAddr: 0x10000345C, symSize: 0xAC }
-  - { offset: 0x4A71, size: 0x8, addend: 0x0, symName: __Z10pattern_10i, symObjAddr: 0x89C, symBinAddr: 0x100003340, symSize: 0x11C }
-  - { offset: 0x4B23, size: 0x8, addend: 0x0, symName: __Z9pattern_9i, symObjAddr: 0x66C, symBinAddr: 0x100003110, symSize: 0x230 }
-  - { offset: 0x4C59, size: 0x8, addend: 0x0, symName: __Z9pattern_8i, symObjAddr: 0x538, symBinAddr: 0x100002FDC, symSize: 0x134 }
-  - { offset: 0x4D0B, size: 0x8, addend: 0x0, symName: __Z9pattern_7i, symObjAddr: 0x400, symBinAddr: 0x100002EA4, symSize: 0x138 }
-  - { offset: 0x4DBD, size: 0x8, addend: 0x0, symName: __Z9pattern_6v, symObjAddr: 0x344, symBinAddr: 0x100002DE8, symSize: 0xBC }
-  - { offset: 0x4E1E, size: 0x8, addend: 0x0, symName: __Z9pattern_5v, symObjAddr: 0x298, symBinAddr: 0x100002D3C, symSize: 0xAC }
-  - { offset: 0x4E7F, size: 0x8, addend: 0x0, symName: __Z9pattern_4v, symObjAddr: 0x1DC, symBinAddr: 0x100002C80, symSize: 0xBC }
-  - { offset: 0x4EE0, size: 0x8, addend: 0x0, symName: __Z9pattern_3v, symObjAddr: 0x134, symBinAddr: 0x100002BD8, symSize: 0xA8 }
-  - { offset: 0x4F41, size: 0x8, addend: 0x0, symName: __Z9pattern_2v, symObjAddr: 0x90, symBinAddr: 0x100002B34, symSize: 0xA4 }
-  - { offset: 0x4FA2, size: 0x8, addend: 0x0, symName: __Z9pattern_1v, symObjAddr: 0x0, symBinAddr: 0x100002AA4, symSize: 0x90 }
+  - { offset: 0x4593, size: 0x8, addend: 0x0, symName: __ZStL8__ioinit, symObjAddr: 0x3453C, symBinAddr: 0x100008000, symSize: 0x0 }
+  - { offset: 0x46B4, size: 0x8, addend: 0x0, symName: __GLOBAL__sub_I_Patterns.cpp, symObjAddr: 0x10FC, symBinAddr: 0x100003A30, symSize: 0x14 }
+  - { offset: 0x46CB, size: 0x8, addend: 0x0, symName: __Z41__static_initialization_and_destruction_0v, symObjAddr: 0x10C0, symBinAddr: 0x1000039F4, symSize: 0x3C }
+  - { offset: 0x46EA, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0xF70, symBinAddr: 0x1000039D8, symSize: 0x1C }
+  - { offset: 0x4709, size: 0x8, addend: 0x0, symName: __Z14bonusPattern_1v, symObjAddr: 0xE88, symBinAddr: 0x1000038F0, symSize: 0xE8 }
+  - { offset: 0x478F, size: 0x8, addend: 0x0, symName: __Z10pattern_15i, symObjAddr: 0xDB0, symBinAddr: 0x100003818, symSize: 0xD8 }
+  - { offset: 0x4813, size: 0x8, addend: 0x0, symName: __Z10pattern_14i, symObjAddr: 0xC74, symBinAddr: 0x1000036DC, symSize: 0x13C }
+  - { offset: 0x48DA, size: 0x8, addend: 0x0, symName: __Z10pattern_13i, symObjAddr: 0xB44, symBinAddr: 0x1000035AC, symSize: 0x130 }
+  - { offset: 0x4990, size: 0x8, addend: 0x0, symName: __Z10pattern_12i, symObjAddr: 0xA64, symBinAddr: 0x1000034CC, symSize: 0xE0 }
+  - { offset: 0x4A21, size: 0x8, addend: 0x0, symName: __Z10pattern_11i, symObjAddr: 0x9B8, symBinAddr: 0x100003420, symSize: 0xAC }
+  - { offset: 0x4A91, size: 0x8, addend: 0x0, symName: __Z10pattern_10i, symObjAddr: 0x89C, symBinAddr: 0x100003304, symSize: 0x11C }
+  - { offset: 0x4B43, size: 0x8, addend: 0x0, symName: __Z9pattern_9i, symObjAddr: 0x66C, symBinAddr: 0x1000030D4, symSize: 0x230 }
+  - { offset: 0x4C79, size: 0x8, addend: 0x0, symName: __Z9pattern_8i, symObjAddr: 0x538, symBinAddr: 0x100002FA0, symSize: 0x134 }
+  - { offset: 0x4D2B, size: 0x8, addend: 0x0, symName: __Z9pattern_7i, symObjAddr: 0x400, symBinAddr: 0x100002E68, symSize: 0x138 }
+  - { offset: 0x4DDD, size: 0x8, addend: 0x0, symName: __Z9pattern_6v, symObjAddr: 0x344, symBinAddr: 0x100002DAC, symSize: 0xBC }
+  - { offset: 0x4E3E, size: 0x8, addend: 0x0, symName: __Z9pattern_5v, symObjAddr: 0x298, symBinAddr: 0x100002D00, symSize: 0xAC }
+  - { offset: 0x4E9F, size: 0x8, addend: 0x0, symName: __Z9pattern_4v, symObjAddr: 0x1DC, symBinAddr: 0x100002C44, symSize: 0xBC }
+  - { offset: 0x4F00, size: 0x8, addend: 0x0, symName: __Z9pattern_3v, symObjAddr: 0x134, symBinAddr: 0x100002B9C, symSize: 0xA8 }
+  - { offset: 0x4F61, size: 0x8, addend: 0x0, symName: __Z9pattern_2v, symObjAddr: 0x90, symBinAddr: 0x100002AF8, symSize: 0xA4 }
+  - { offset: 0x4FC2, size: 0x8, addend: 0x0, symName: __Z9pattern_1v, symObjAddr: 0x0, symBinAddr: 0x100002A68, symSize: 0x90 }
 ...
