@@ -371,26 +371,26 @@ void bonusPattern_1()
 
 int main()
 {
-    // pattern_1();
-    // pattern_2();
-    // pattern_3();
-    // pattern_4();
-    // pattern_5();
-    // pattern_6();
-    // pattern_7(5);
-    // pattern_8(5);
-    // pattern_9(5);
-    // pattern_10(5);
-    // pattern_11(5);
-    // pattern_12(5);
-    // pattern_13(5);
-    // pattern_14(4);
-    // pattern_15(5);
-    // pattern_16(5);
-    // pattern_17(5);
+    pattern_1();
+    pattern_2();
+    pattern_3();
+    pattern_4();
+    pattern_5();
+    pattern_6();
+    pattern_7(5);
+    pattern_8(5);
+    pattern_9(5);
+    pattern_10(5);
+    pattern_11(5);
+    pattern_12(5);
+    pattern_13(5);
+    pattern_14(4);
+    pattern_15(5);
+    pattern_16(5);
+    pattern_17(5);
 
     // Bonus Patterns
-    // bonusPattern_1();
+    bonusPattern_1();
 
     return 0;
 }

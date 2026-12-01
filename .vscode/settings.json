@@ -1,3 +1,15 @@
 {
-    "C_Cpp.errorSquiggles": "enabled"
+  "files.exclude": {
+    "**/build": true,
+    "**/*.dSYM": true
+  },
+  "terminal.integrated.tabs.enabled": false,
+  "terminal.integrated.defaultLocation": "panel",
+  "code-runner.runInTerminal": true,
+  "code-runner.saveFileBeforeRun": true,
+  "code-runner.executorMap": {
+    "cpp": "cd \"$dir\" && /opt/homebrew/bin/g++-16 -std=c++17 \"$fileName\" -o \"$dir$fileNameWithoutExt\" && \"$dir$fileNameWithoutExt\""
+  },
+  "code-runner.showRunIconInEditorTitleMenu": true,
+  "code-runner.preserveFocus": false
 }
