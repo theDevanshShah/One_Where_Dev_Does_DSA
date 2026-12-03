@@ -11,5 +11,6 @@
     "cpp": "cd \"$dir\" && /opt/homebrew/bin/g++-16 -std=c++17 \"$fileName\" -o \"$dir$fileNameWithoutExt\" && \"$dir$fileNameWithoutExt\""
   },
   "code-runner.showRunIconInEditorTitleMenu": true,
-  "code-runner.preserveFocus": false
+  "code-runner.preserveFocus": false,
+  "code-runner.ignoreSelection": true
 }
