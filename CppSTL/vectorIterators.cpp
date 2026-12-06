@@ -82,5 +82,24 @@ int main()
         - For a vector, begin()+i can move i positions. A list's iterator
           does not support that kind of jump; iterator abilities vary by type.
     */
+
+    vector<int> newVector = {144, 2532, 345, 234, 5532};
+    for (int value : newVector)
+    {
+        cout << value << endl;
+    }
+
+    // let's do it using iterators
+
+    vector<int> newVec = {1, 2, 3, 4, 5, 6};
+
+    vector<int>::iterator it;
+    // auto it;
+
+    for (it = newVec.begin(); it != newVec.end(); it++)
+
+    {
+        cout << *(it) << endl;
+    }
     return 0;
 }

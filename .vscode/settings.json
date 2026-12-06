@@ -12,5 +12,9 @@
   },
   "code-runner.showRunIconInEditorTitleMenu": true,
   "code-runner.preserveFocus": false,
-  "code-runner.ignoreSelection": true
+  "code-runner.ignoreSelection": true,
+  "[cpp]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "ms-vscode.cpptools"
+  }
 }
