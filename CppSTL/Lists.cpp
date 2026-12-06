@@ -4,93 +4,156 @@
 using namespace std;
 
 /*
-    std::list — a doubly linked list from the C++ Standard Library
+    std::list — a doubly linked sequence
 
-    A list stores values in nodes connected to the previous and next nodes.
-    Unlike vector, its elements are not kept next to each other in memory.
-    Include <list> to use std::list.
+    A list stores each value in its own node. Each node links to the node
+    before it and the node after it:
 
-    Think of each node as a box with links:
-        previous <-> [ value ] <-> next
+        nullptr <- [10] <-> [20] <-> [30] -> nullptr
 
-    This makes adding/removing at either end convenient, but accessing an
-    element by index is not supported. To reach the 5th item, you walk there.
+    Include <list> to use std::list. Every element has the same type:
+        list<int>    stores ints
+        list<string> stores strings (also include <string>)
+
+    Unlike vector, a list does not store elements in one contiguous block.
+    It has no [] indexing and no capacity(). To reach an element, walk from
+    an end using an iterator.
 */
+
 int main()
 {
+    cout << boolalpha; // print bool values as "true" or "false"
+
+    // Create a list with three starting values.
     list<int> numbers = {20, 30, 40};
 
-    // Add/remove at either end.
-    numbers.push_front(10); // {10, 20, 30, 40}
-    numbers.push_back(50);  // {10, 20, 30, 40, 50}
-    numbers.emplace_back(60); // constructs a new last value in place
+    // Add at either end. push_* copies a value; emplace_* constructs it there.
+    numbers.push_front(10);   // {10, 20, 30, 40}
+    numbers.push_back(50);    // {10, 20, 30, 40, 50}
+    numbers.emplace_back(60); // {10, 20, 30, 40, 50, 60}
 
-    cout << "List values: ";
+    cout << "After adding at both ends: ";
     for (int value : numbers)
     {
         cout << value << ' ';
     }
     cout << '\n';
 
-    cout << "first = " << numbers.front()
-         << ", last = " << numbers.back() << '\n';
-    cout << "size = " << numbers.size()
-         << ", empty = " << boolalpha << numbers.empty() << "\n\n";
+    // front() and back() access the end values; size() counts elements.
+    // Check empty() before front(), back(), pop_front(), or pop_back().
+    cout << "First = " << numbers.front()
+         << ", last = " << numbers.back()
+         << ", size = " << numbers.size()
+         << ", empty = " << numbers.empty() << "\n\n";
 
-    // A list iterator works like the one from the vector lesson:
-    // begin() points at the first value; end() is just after the last value.
-    // Use *it to read the value at the position. Never dereference end().
-    cout << "Walk with an iterator: ";
+    /*
+        Iterators are positions, not values:
+        begin() points to the first element.
+        end() is a marker just AFTER the last element; never dereference it.
+        ++it moves one node forward. A list iterator can also move backward
+        with --it, but cannot jump with it + 3.
+    */
+    cout << "Walk through the list with an iterator: ";
     for (auto it = numbers.begin(); it != numbers.end(); ++it)
     {
-        cout << *it << ' ';
+        cout << *it << ' '; // *it reads the value at the iterator's position
     }
-    cout << '\n';
+    cout << "\n\n";
 
     /*
-        Unlike vector iterators, list iterators are bidirectional:
-        ++it moves forward and --it moves backward, one node at a time.
-        They do not support jumps like it + 3, and list has no [] indexing.
+        Insert before a known position:
+        1. Walk to 30. Finding that position takes time proportional to how
+           far we walk.
+        2. insert() adds 25 immediately before that position.
+        Inserting at a known list iterator does not shift later elements.
     */
-    auto it = numbers.begin();
-    ++it; // move from 10 to 20
-    cout << "Second value by walking: " << *it << '\n';
+    auto position = numbers.begin(); // points to 10
+    ++position;                      // points to 20
+    ++position;                      // points to 30
+    auto inserted = numbers.insert(position, 25);
 
-    // Insert before the iterator; erase the element at the iterator.
-    // With a valid iterator, these operations do not shift all later values.
-    numbers.insert(it, 15); // {10, 15, 20, 30, 40, 50, 60}
-    it = numbers.begin();
-    ++it;                   // points to 15
-    numbers.erase(it);      // removes 15
-
-    cout << "After insert and erase: ";
+    cout << "After inserting 25 before 30: ";
     for (int value : numbers)
     {
         cout << value << ' ';
     }
     cout << '\n';
 
-    // pop_front/pop_back remove values; they do not return the removed value.
+    // erase() removes the element at the iterator and returns the next one.
+    // The iterator to the erased element is invalid after erase().
+    numbers.erase(inserted);
+
+    cout << "After erasing 25: ";
+    for (int value : numbers)
+    {
+        cout << value << ' ';
+    }
+    cout << "\n\n";
+
+    // pop_front()/pop_back() remove values, but do not return them.
     numbers.pop_front();
     numbers.pop_back();
+    cout << "After removing the first and last values: ";
+    for (int value : numbers)
+    {
+        cout << value << ' ';
+    }
+    cout << "\n\n";
 
     /*
-        Quick comparison with vector:
-        - list: no random indexing; walk with iterators to reach an item.
-        - list: insert/erase at a known position is O(1), but finding that
-          position by walking is O(n).
-        - vector: supports fast indexing and usually uses less memory, but
-          insert/erase in the middle shifts later elements.
-        - list uses extra memory for links between nodes.
-
-        Common traps:
-        - list has no numbers[i] and no iterator arithmetic like begin()+i.
-        - Never use front(), back(), pop_front(), or pop_back() on an empty list.
-        - Inserting/erasing a list node keeps other element iterators valid;
-          an iterator to an erased node is invalid and must not be reused.
-        - Choose list when its operations fit the problem; vector is the usual
-          default for a simple sequence of values.
+        A small version of the original push/emplace example:
+        push_front adds before the current first node; push_back adds after
+        the current last node.
     */
+    list<int> firstList;
+    firstList.push_back(199);
+    firstList.push_front(234);
+    firstList.push_front(345);
+    firstList.push_front(456);
+
+    cout << "firstList after push_back/push_front: ";
+    for (int value : firstList)
+    {
+        cout << value << ' ';
+    }
+    cout << '\n';
+
+    firstList.pop_back();
+    firstList.emplace_front(2342);
+    firstList.emplace_back(432);
+
+    cout << "After pop_back/emplace_front/emplace_back: ";
+    for (int value : firstList)
+    {
+        cout << value << ' ';
+    }
+    cout << "\n\n";
+
+    /*
+        Complexity and choosing a container:
+        - push_front / push_back / pop_front / pop_back: O(1)
+        - insert / erase at an already-known iterator: O(1)
+        - finding an element by walking: O(n)
+        - reaching the element at position i: O(n); there is no numbers[i]
+        - list nodes use extra memory for links and are not contiguous
+
+        Compared with vector:
+        - vector gives O(1) indexing and is usually the better default.
+        - list can be useful when you frequently insert/erase at positions
+          you already have iterators for, or need efficient changes at both
+          ends without shifting elements.
+        - Merely needing to insert "somewhere in the middle" does not make
+          list automatically faster: first finding that position is O(n).
+
+        Iterator safety:
+        - Inserting a list element keeps existing iterators valid.
+        - Erasing an element invalidates only iterators/references to it.
+        - Never use an iterator to a removed element.
+        - Never call front/back/pop on an empty list.
+    */
+    numbers.clear();
+    cout << "After clear(): empty = " << numbers.empty()
+         << ", size = " << numbers.size() << '\n';
 
     return 0;
 }
