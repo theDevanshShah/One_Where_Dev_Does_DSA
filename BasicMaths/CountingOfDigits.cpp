@@ -1,9 +1,9 @@
 #include <iostream>
 using namespace std;
 
+// https://www.naukri.com/code360/problems/number-of-digits_9173?leftPanelTabValue=PROBLEM
 int countDigits(int n)
 {
-    // Write your code here.
     int count = 0;
     while (n > 0)
     {
